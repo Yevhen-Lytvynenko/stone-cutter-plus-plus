@@ -1,0 +1,23 @@
+# StoneCutter++ main configuration
+
+damage:
+  # Deal damage to entities standing on a stonecutter
+  enabled: true
+  # Damage per hit (half-hearts: 2.0 = 1 heart)
+  amount: 2.0
+  # How often damage is applied while standing on a stonecutter (in ticks, 20 = 1 second)
+  interval-ticks: 20
+  sound:
+    enabled: true
+    volume: 0.8
+    pitch: 0.8
+
+random-craft:
+  # Convert dropped items on a stonecutter into a random recipe output
+  enabled: true
+  # Delay before checking if an item landed on a stonecutter (in ticks)
+  check-delay-ticks: 2
+  sound:
+    enabled: true
+    volume: 1.0
+    pitch: 1.0

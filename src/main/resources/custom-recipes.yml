@@ -1,0 +1,22 @@
+# StoneCutter++ custom recipes
+#
+# Put your server-specific recipes here.
+#
+# Example:
+
+recipes:
+
+  diamond_tools:
+
+    input: DIAMOND
+
+    outputs:
+
+      - material: DIAMOND_AXE
+        amount: 1
+
+      - material: DIAMOND_PICKAXE
+        amount: 1
+
+      - material: DIAMOND_SWORD
+        amount: 1

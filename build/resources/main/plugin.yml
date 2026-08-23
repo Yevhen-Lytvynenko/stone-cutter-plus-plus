@@ -1,0 +1,8 @@
+name: StoneCutterPP
+version: '1.0.0'
+
+main: dev.zheki_4_ka.stoneCutterPlusPlus.StoneCutterPlusPlus
+api-version: '1.21'
+load: POSTWORLD
+author: ZheKi_4_Ka
+description: Expanded and interactive Stonecutter system for Paper servers.
